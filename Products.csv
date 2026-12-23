@@ -1,0 +1,251 @@
+product_id,product_name,category,subcategory,brand,mrp,unit_cost,product_gross_margin,product_gross_profit,product_status
+PROD0001,Haircare Product 1,Beauty,Haircare,Vivid,19575.69,11470.95,0.41,8104.74,Active
+PROD0002,Decor Product 2,Home & Kitchen,Decor,DailyHarvest,1306.4,801.38,0.39,505.02,Active
+PROD0003,Cookware Product 3,Home & Kitchen,Cookware,UrbanWeave,13393.69,8513.74,0.36,4879.95,Active
+PROD0004,Men's Wear Product 4,Electronics ,Men's Wear,PureGlow,5511.86,3215,0.42,2296.86,Active
+PROD0005,Footwear Product 5,Fashion,Footwear,DailyHarvest,11400.31,8273.53,0.27,3126.78,Active
+PROD0006,Snacks Product 6,Grocery,Snacks,DailyHarvest,44928.55,32725.14,0.27,12203.41,Active
+PROD0007,Appliances Product 7,Home & Kitchen,Appliances,Kraftline,37039.26,27400.07,0.26,9639.19,Discontinued
+PROD0008,Staples Product 8,Grocery,Staples,HomeNest,21345.25,13654.12,0.36,7691.13,Discontinued
+PROD0009,Women's Wear Product 9,Fashion,Women's Wear,PureGlow,32605.17,17204.24,0.47,15400.93,Discontinued
+PROD0010,Haircare Product 10,Beauty,Haircare,PureGlow,35677.58,20187.72,0.43,15489.86,Discontinued
+PROD0011,Skincare Product 11,Beauty,Skincare,NovaTech,19852.34,15198.74,0.23,4653.6,Active
+PROD0012,Women's Wear Product 12,Fashion,Women's Wear,Vivid,13888.93,10041.53,0.28,3847.4,Active
+PROD0013,Furniture Product 13,Home & Kitchen,Furniture,Kraftline,18977.22,13354.88,0.30,5622.34,Active
+PROD0014,Cookware Product 14,Home & Kitchen,Cookware,HomeNest,25627.04,11837.57,0.54,13789.47,Active
+PROD0015,Decor Product 15,Home & Kitchen,Decor,Kraftline,44111.69,23183.15,0.47,20928.54,Active
+PROD0016,Household Product 16,Grocery,Household,Vivid,8636.76,4233.71,0.51,4403.05,Active
+PROD0017,Audio Product 17,Electronics,Audio,NovaTech,4872.33,3189.31,0.35,1683.02,Discontinued
+PROD0018,Audio Product 18,Electronics,Audio,Kraftline,9114.34,7174.79,0.21,1939.55,Active
+PROD0019,Women's Wear Product 19,Fashion,Women's Wear,Vivid,13240.82,8527.44,0.36,4713.38,Active
+PROD0020,Cookware Product 20,Home & Kitchen,Cookware,Kraftline,7896.96,6065.59,0.23,1831.37,Discontinued
+PROD0021,Men's Wear Product 21,Fashion,Men's Wear,UrbanWeave,5984.5,3619.5,0.40,2365,Discontinued
+PROD0022,Women's Wear Product 22,Fashion,Women's Wear,Vivid,39195.99,22130.45,0.44,17065.54,Active
+PROD0023,Beverages Product 23,Grocery,Beverages,Vivid,26519.23,16864,0.36,9655.23,Active
+PROD0024,Men's Wear Product 24,Fashion,Men's Wear,Kraftline,44600.6,27425.83,0.39,17174.77,Active
+PROD0025,Beverages Product 25,Grocery,Beverages,Vivid,40981.46,31773.69,0.22,9207.77,Discontinued
+PROD0026,Staples Product 26,Grocery,Staples,Vivid,33230.36,18493.6,0.44,14736.76,Active
+PROD0027,Decor Product 27,Home & Kitchen,Decor,HomeNest,27663.25,20738.98,0.25,6924.27,Discontinued
+PROD0028,Women's Wear Product 28,Fashion,Women's Wear,Vivid,40518.31,29225.87,0.28,11292.44,Discontinued
+PROD0029,Men's Wear Product 29,Fashion,Men's Wear,PureGlow,17830.49,14262.69,0.20,3567.8,Active
+PROD0030,Appliances Product 30,Home & Kitchen,Appliances,PureGlow,30065.9,14272.14,0.53,15793.76,Discontinued
+PROD0031,Personal Care Product 31,Beauty,Personal Care,UrbanWeave,5630.25,3301.75,0.41,2328.5,Active
+PROD0032,Haircare Product 32,Beauty,Haircare,NovaTech,7583.96,3994.68,0.47,3589.28,Discontinued
+PROD0033,Mobiles Product 33,Electronics,Mobiles,Vivid,28820.86,20174.03,0.30,8646.83,Discontinued
+PROD0034,Decor Product 34,Home & Kitchen,Decor,NovaTech,38538.49,22998.6,0.40,15539.89,Active
+PROD0035,Audio Product 35,Electronics,Audio,Vivid,14853.87,10798.91,0.27,4054.96,Discontinued
+PROD0036,Mobiles Product 36,Electronics,Mobiles,Vivid,24769.15,13366.64,0.46,11402.51,Active
+PROD0037,Haircare Product 37,Beauty,Haircare,NovaTech,37901.84,19448.12,0.49,18453.72,Active
+PROD0038,Footwear Product 38,Fashion,Footwear,HomeNest,5761.11,4172.97,0.28,1588.14,Active
+PROD0039,Computers Product 39,Electronics,Computers,,7075.8,4121.6,0.42,2954.2,Active
+PROD0040,Snacks Product 40,Grocery,Snacks,UrbanWeave,20003.65,9355.1,0.53,10648.55,Discontinued
+PROD0041,Decor Product 41,Home & Kitchen,Decor,Kraftline,2547.26,1150.66,0.55,1396.6,Active
+PROD0042,Footwear Product 42,Fashion,Footwear,NovaTech,40912.19,21437.77,0.48,19474.42,Discontinued
+PROD0043,Mobiles Product 43,Electronics,Mobiles,UrbanWeave,15302.16,7973.9,0.48,7328.26,Active
+PROD0044,Audio Product 44,Electronics,Audio,UrbanWeave,32635.44,15217.4,0.53,17418.04,Active
+PROD0045,Furniture Product 45,Home & Kitchen,Furniture,Kraftline,28184.99,22426.83,0.20,5758.16,Discontinued
+PROD0046,Audio Product 46,Electronics,Audio,HomeNest,9776.56,5689.31,0.42,4087.25,Active
+PROD0047,Personal Care Product 47,Beauty,Personal Care,Vivid,14366.88,8533.91,0.41,5832.97,Active
+PROD0048,Computers Product 48,Electronics,Computers,UrbanWeave,29317.19,17195.19,0.41,12122,Active
+PROD0049,Haircare Product 49,Beauty,Haircare,UrbanWeave,34585.79,21956.55,0.37,12629.24,Active
+PROD0050,Cookware Product 50,Home & Kitchen,Cookware,Kraftline,27073.65,22014.23,0.19,5059.42,Active
+PROD0051,Furniture Product 51,Home & Kitchen,Furniture,Aster,28663.47,22273.46,0.22,6390.01,Discontinued
+PROD0052,Computers Product 52,Electronics,Computers,Vivid,989.68,779.35,0.21,210.33,Discontinued
+PROD0053,Snacks Product 53,Grocery,Snacks,NovaTech,22752.72,16170.65,0.29,6582.07,Active
+PROD0054,Mobiles Product 54,Electronics,Mobiles,PureGlow,14035.73,10148.22,0.28,3887.51,Active
+PROD0055,Audio Product 55,Electronics,Audio,HomeNest,16978.03,9503.41,0.44,7474.62,Discontinued
+PROD0056,Men's Wear Product 56,Fashion,Men's Wear,Vivid,10864.5,7804.67,0.28,3059.83,Active
+PROD0057,Footwear Product 57,Fashion,Footwear,NovaTech,14425.05,10691.55,0.26,3733.5,Discontinued
+PROD0058,Cookware Product 58,Home & Kitchen,Cookware,Aster,10458.88,7542.56,0.28,2916.32,Active
+PROD0059,Men's Wear Product 59,Fashion,Men's Wear,PureGlow,40817.02,28410.78,0.30,12406.24,Active
+PROD0060,Household Product 60,Grocery,Household,NovaTech,23561.46,12202.76,0.48,11358.7,Active
+PROD0061,Skincare Product 61,Beauty,Skincare,HomeNest,42923.97,20143.34,0.53,22780.63,Active
+PROD0062,Men's Wear Product 62,Fashion,Men's Wear,PureGlow,7979.85,5211.43,0.35,2768.42,Active
+PROD0063,Staples Product 63,Grocery,Staples,HomeNest,19294.97,12017.24,0.38,7277.73,Active
+PROD0064,Accessories Product 64,Fashion,Accessories,DailyHarvest,8103.49,4393.05,0.46,3710.44,Discontinued
+PROD0065,Footwear Product 65,Fashion,Footwear,Aster,38836.53,24390.63,0.37,14445.9,Discontinued
+PROD0066,Skincare Product 66,Beauty,Skincare,Kraftline,21287.43,12908.65,0.39,8378.78,Active
+PROD0067,Skincare Product 67,Beauty,Skincare,,34334.19,20879.89,0.39,13454.3,Active
+PROD0068,Snacks Product 68,Grocery,Snacks,Kraftline,24967.33,12858.39,0.48,12108.94,Discontinued
+PROD0069,Decor Product 69,Home & Kitchen,Decor,Vivid,12887.8,8480.08,0.34,4407.72,Active
+PROD0070,Furniture Product 70,Home & Kitchen,Furniture,PureGlow,32225.59,16835.13,0.48,15390.46,Active
+PROD0071,Computers Product 71,Electronics,Computers,Kraftline,22216.62,17606.8,0.21,4609.82,Active
+PROD0072,Haircare Product 72,Beauty,Haircare,UrbanWeave,13989.23,11406.58,0.18,2582.65,Discontinued
+PROD0073,Mobiles Product 73,Electronics,Mobiles,PureGlow,17439.59,11497.49,0.34,5942.1,Discontinued
+PROD0074,Appliances Product 74,Home & Kitchen,Appliances,Aster,23029.96,14527.07,0.37,8502.89,Active
+PROD0075,Haircare Product 75,Beauty,Haircare,NovaTech,33157.49,17894.12,0.46,15263.37,Active
+PROD0076,Audio Product 76,Electronics,Audio,HomeNest,11906.88,7364.69,0.38,4542.19,Active
+PROD0077,Women's Wear Product 77,Fashion,Women's Wear,Kraftline,751.73,552.72,0.26,199.01,Discontinued
+PROD0078,Staples Product 78,Grocery,Staples,Kraftline,23429.98,12180.42,0.48,11249.56,Active
+PROD0079,Haircare Product 79,Beauty,Haircare,Kraftline,31193.98,19815.64,0.36,11378.34,Active
+PROD0080,Personal Care Product 80,Beauty,Personal Care,Aster,39149.79,19200.29,0.51,19949.5,Active
+PROD0081,Furniture Product 81,Home & Kitchen,Furniture,DailyHarvest,41864.69,25003.64,0.40,16861.05,Active
+PROD0082,Accessories Product 82,Fashion,Accessories,Kraftline,269.72,128.34,0.52,141.38,Discontinued
+PROD0083,Decor Product 83,Home & Kitchen,Decor,HomeNest,7843.59,4616.9,0.41,3226.69,Active
+PROD0084,Skincare Product 84,Beauty,Skincare,PureGlow,22716.6,11149.04,0.51,11567.56,Active
+PROD0085,Men's Wear Product 85,Electronics ,Men's Wear,PureGlow,33795.97,25326.57,0.25,8469.4,Active
+PROD0086,Haircare Product 86,Beauty,Haircare,HomeNest,28281.94,19261.02,0.32,9020.92,Active
+PROD0087,Cookware Product 87,Home & Kitchen,Cookware,Aster,17121.62,9458.02,0.45,7663.6,Active
+PROD0088,Snacks Product 88,Grocery,Snacks,UrbanWeave,21609.27,15103.53,0.30,6505.74,Active
+PROD0089,Computers Product 89,Electronics,Computers,NovaTech,33880.33,15336.74,0.55,18543.59,Active
+PROD0090,Men's Wear Product 90,Fashion,Men's Wear,DailyHarvest,17029.2,10940.03,0.36,6089.17,Discontinued
+PROD0091,Haircare Product 91,Beauty,Haircare,Aster,27275.45,15670.39,0.43,11605.06,Active
+PROD0092,Footwear Product 92,Fashion,Footwear,NovaTech,29995.17,17697.79,0.41,12297.38,Active
+PROD0093,Cookware Product 93,Home & Kitchen,Cookware,Kraftline,337.2,260.35,0.23,76.85,Active
+PROD0094,Mobiles Product 94,Electronics,Mobiles,PureGlow,39131.31,21655.38,0.45,17475.93,Active
+PROD0095,Personal Care Product 95,Electronics ,Personal Care,Kraftline,30940.77,23881.5,0.23,7059.27,Active
+PROD0096,Computers Product 96,Electronics,Computers,NovaTech,944.05,550.64,0.42,393.41,Active
+PROD0097,Skincare Product 97,Beauty,Skincare,UrbanWeave,27382.59,16376.46,0.40,11006.13,Active
+PROD0098,Haircare Product 98,Electronics ,Haircare,,44411.83,34069.51,0.23,10342.32,Discontinued
+PROD0099,Furniture Product 99,Home & Kitchen,Furniture,NovaTech,32094.71,24772.23,0.23,7322.48,Active
+PROD0100,Skincare Product 100,Beauty,Skincare,Vivid,13699.71,9576.55,0.30,4123.16,Active
+PROD0101,Skincare Product 101,Beauty,Skincare,PureGlow,21800.63,14171.44,0.35,7629.19,Active
+PROD0102,Men's Wear Product 102,Fashion,Men's Wear,NovaTech,4924.15,4025.71,0.18,898.44,Active
+PROD0103,Decor Product 103,Home & Kitchen,Decor,DailyHarvest,34530.4,18354.26,0.47,16176.14,Discontinued
+PROD0104,Audio Product 104,Electronics,Audio,Vivid,41538.5,28429.48,0.32,13109.02,Active
+PROD0105,Furniture Product 105,Home & Kitchen,Furniture,UrbanWeave,41943.67,30767.56,0.27,11176.11,Active
+PROD0106,Personal Care Product 106,Beauty,Personal Care,Kraftline,33484.7,24050.73,0.28,9433.97,Active
+PROD0107,Footwear Product 107,Fashion,Footwear,UrbanWeave,5382.03,2596.52,0.52,2785.51,Active
+PROD0108,Snacks Product 108,Grocery,Snacks,Aster,33558.62,16543.03,0.51,17015.59,Active
+PROD0109,Decor Product 109,Home & Kitchen,Decor,NovaTech,26045.45,11736.63,0.55,14308.82,Active
+PROD0110,Haircare Product 110,Beauty,Haircare,HomeNest,14519.33,8494.66,0.41,6024.67,Active
+PROD0111,Accessories Product 111,Electronics,Accessories,Aster,610.65,467.38,0.23,143.27,Active
+PROD0112,Furniture Product 112,Home & Kitchen,Furniture,DailyHarvest,22592,13976.32,0.38,8615.68,Active
+PROD0113,Computers Product 113,Electronics,Computers,UrbanWeave,14037.64,11460.67,0.18,2576.97,Active
+PROD0114,Household Product 114,Grocery,Household,DailyHarvest,28471.88,15084.71,0.47,13387.17,Discontinued
+PROD0115,Computers Product 115,Electronics,Computers,PureGlow,7040.21,5035.18,0.28,2005.03,Active
+PROD0116,Accessories Product 116,Fashion,Accessories,HomeNest,32787.04,18382.63,0.44,14404.41,Active
+PROD0117,Household Product 117,Grocery,Household,Aster,15315.31,10733.31,0.30,4582,Discontinued
+PROD0118,Skincare Product 118,Beauty,Skincare,PureGlow,23846.96,13228.5,0.45,10618.46,Discontinued
+PROD0119,Audio Product 119,Electronics,Audio,NovaTech,14688.48,10910.2,0.26,3778.28,Active
+PROD0120,Personal Care Product 120,Beauty,Personal Care,Vivid,7532.68,3773.1,0.50,3759.58,Active
+PROD0121,Women's Wear Product 121,Fashion,Women's Wear,NovaTech,9971.73,7248.47,0.27,2723.26,Active
+PROD0122,Staples Product 122,Electronics ,Staples,HomeNest,30588.32,24952.09,0.18,5636.23,Discontinued
+PROD0123,Personal Care Product 123,Electronics ,Personal Care,UrbanWeave,37906.21,30045.01,0.21,7861.2,Active
+PROD0124,Skincare Product 124,Beauty,Skincare,Aster,42538.78,20989.41,0.51,21549.37,Discontinued
+PROD0125,Accessories Product 125,Fashion,Accessories,Kraftline,11175.29,5520.11,0.51,5655.18,Discontinued
+PROD0126,Furniture Product 126,Home & Kitchen,Furniture,UrbanWeave,29444.96,17339.77,0.41,12105.19,Discontinued
+PROD0127,Haircare Product 127,Beauty,Haircare,NovaTech,28528.17,17536.09,0.39,10992.08,Active
+PROD0128,Mobiles Product 128,Electronics,Mobiles,PureGlow,5667.03,3895.07,0.31,1771.96,Active
+PROD0129,Household Product 129,Grocery,Household,HomeNest,12462.15,9044.82,0.27,3417.33,Discontinued
+PROD0130,Personal Care Product 130,Beauty,Personal Care,HomeNest,31682.32,17754.6,0.44,13927.72,Active
+PROD0131,Cookware Product 131,Home & Kitchen,Cookware,HomeNest,32176.53,24744.33,0.23,7432.2,Discontinued
+PROD0132,Accessories Product 132,Electronics,Accessories,Vivid,25111.05,16283.87,0.35,8827.18,Active
+PROD0133,Staples Product 133,Grocery,Staples,UrbanWeave,33956.92,17887.2,0.47,16069.72,Active
+PROD0134,Snacks Product 134,Grocery,Snacks,Aster,437.52,269.28,0.38,168.24,Active
+PROD0135,Audio Product 135,Electronics,Audio,UrbanWeave,25963.21,17952.96,0.31,8010.25,Active
+PROD0136,Mobiles Product 136,Electronics,Mobiles,Aster,44100.77,28104.31,0.36,15996.46,Active
+PROD0137,Personal Care Product 137,Beauty,Personal Care,DailyHarvest,202.83,113.83,0.44,89,Discontinued
+PROD0138,Accessories Product 138,Fashion,Accessories,Aster,31340.24,20163.89,0.36,11176.35,Active
+PROD0139,Mobiles Product 139,Electronics ,Mobiles,DailyHarvest,10821.33,5622.63,0.48,5198.7,Active
+PROD0140,Women's Wear Product 140,Fashion,Women's Wear,Kraftline,26711.48,14761.74,0.45,11949.74,Active
+PROD0141,Beverages Product 141,Grocery,Beverages,HomeNest,11877.48,8200.38,0.31,3677.1,Discontinued
+PROD0142,Skincare Product 142,Beauty,Skincare,HomeNest,42524.32,29780.4,0.30,12743.92,Active
+PROD0143,Computers Product 143,Electronics,Computers,PureGlow,44792.09,31704.61,0.29,13087.48,Active
+PROD0144,Snacks Product 144,Grocery,Snacks,Kraftline,19001.37,9629.74,0.49,9371.63,Discontinued
+PROD0145,Audio Product 145,Electronics,Audio,UrbanWeave,3672.18,1821.8,0.50,1850.38,Discontinued
+PROD0146,Computers Product 146,Electronics,Computers,Aster,28879.59,16872.7,0.42,12006.89,Active
+PROD0147,Women's Wear Product 147,Fashion,Women's Wear,PureGlow,12458.65,6057.9,0.51,6400.75,Discontinued
+PROD0148,Mobiles Product 148,Electronics,Mobiles,DailyHarvest,8071.94,5807.61,0.28,2264.33,Discontinued
+PROD0149,Computers Product 149,Electronics ,Computers,DailyHarvest,31580.11,24322.92,0.23,7257.19,Active
+PROD0150,Audio Product 150,Electronics,Audio,HomeNest,14445.56,10519.16,0.27,3926.4,Active
+PROD0151,Household Product 151,Grocery,Household,NovaTech,21562.89,10721.11,0.50,10841.78,Active
+PROD0152,Women's Wear Product 152,Fashion,Women's Wear,NovaTech,17169.65,12398.31,0.28,4771.34,Active
+PROD0153,Accessories Product 153,Fashion,Accessories,Aster,31863.75,16497.41,0.48,15366.34,Discontinued
+PROD0154,Beverages Product 154,Grocery,Beverages,PureGlow,12556.15,7637.57,0.39,4918.58,Active
+PROD0155,Computers Product 155,Electronics,Computers,UrbanWeave,18411.27,10415.49,0.43,7995.78,Active
+PROD0156,Audio Product 156,Electronics,Audio,NovaTech,42529.98,21736.73,0.49,20793.25,Active
+PROD0157,Decor Product 157,Home & Kitchen,Decor,Kraftline,36413.75,16530.28,0.55,19883.47,Active
+PROD0158,Haircare Product 158,Beauty,Haircare,UrbanWeave,23272.03,19065.45,0.18,4206.58,Discontinued
+PROD0159,Audio Product 159,Electronics,Audio,Kraftline,41007.62,29771.1,0.27,11236.52,Active
+PROD0160,Men's Wear Product 160,Fashion,Men's Wear,PureGlow,27409.94,22117.62,0.19,5292.32,Active
+PROD0161,Computers Product 161,Electronics,Computers,NovaTech,37805.36,24197.82,0.36,13607.54,Discontinued
+PROD0162,Haircare Product 162,Beauty,Haircare,Aster,7836.85,6338.44,0.19,1498.41,Active
+PROD0163,Staples Product 163,Grocery,Staples,DailyHarvest,13194.19,8295.93,0.37,4898.26,Active
+PROD0164,Accessories Product 164,Electronics,Accessories,NovaTech,9941.57,5594.95,0.44,4346.62,Discontinued
+PROD0165,Household Product 165,Grocery,Household,Vivid,2774.91,1254.76,0.55,1520.15,Active
+PROD0166,Appliances Product 166,Home & Kitchen,Appliances,HomeNest,5000.06,2897.02,0.42,2103.04,Discontinued
+PROD0167,Cookware Product 167,Home & Kitchen,Cookware,UrbanWeave,4739.03,2995.34,0.37,1743.69,Active
+PROD0168,Skincare Product 168,Beauty,Skincare,DailyHarvest,41107.2,18603.35,0.55,22503.85,Active
+PROD0169,Haircare Product 169,Beauty,Haircare,HomeNest,16968.44,9924.22,0.42,7044.22,Active
+PROD0170,Accessories Product 170,Electronics,Accessories,HomeNest,29600.98,18132.43,0.39,11468.55,Active
+PROD0171,Skincare Product 171,Beauty,Skincare,PureGlow,16293.17,12579.8,0.23,3713.37,Active
+PROD0172,Footwear Product 172,Fashion,Footwear,Aster,2002.52,1193.47,0.40,809.05,Active
+PROD0173,Women's Wear Product 173,Fashion,Women's Wear,DailyHarvest,42687.19,34366.97,0.19,8320.22,Active
+PROD0174,Haircare Product 174,Beauty,Haircare,HomeNest,24845.09,18532.78,0.25,6312.31,Active
+PROD0175,Personal Care Product 175,Beauty,Personal Care,Kraftline,32724.28,23708.76,0.28,9015.52,Active
+PROD0176,Mobiles Product 176,Electronics,Mobiles,Aster,35713.33,17737.59,0.50,17975.74,Active
+PROD0177,Men's Wear Product 177,Fashion,Men's Wear,NovaTech,30587.98,17636.79,0.42,12951.19,Discontinued
+PROD0178,Haircare Product 178,Beauty,Haircare,Kraftline,12842.89,6171.88,0.52,6671.01,Active
+PROD0179,Snacks Product 179,Grocery,Snacks,DailyHarvest,32870.07,17064.11,0.48,15805.96,Active
+PROD0180,Furniture Product 180,Home & Kitchen,Furniture,Vivid,30051.27,18294.88,0.39,11756.39,Active
+PROD0181,Snacks Product 181,Grocery,Snacks,HomeNest,8651.56,6629.71,0.23,2021.85,Active
+PROD0182,Audio Product 182,Electronics,Audio,PureGlow,18176.89,10021.44,0.45,8155.45,Active
+PROD0183,Skincare Product 183,Beauty,Skincare,NovaTech,27817.35,13453.75,0.52,14363.6,Discontinued
+PROD0184,Personal Care Product 184,Beauty,Personal Care,PureGlow,13928.08,9531.33,0.32,4396.75,Active
+PROD0185,Decor Product 185,Home & Kitchen,Decor,NovaTech,21667.43,13837.89,0.36,7829.54,Active
+PROD0186,Computers Product 186,Electronics,Computers,Kraftline,16487.57,13172.08,0.20,3315.49,Active
+PROD0187,Cookware Product 187,Home & Kitchen,Cookware,Aster,8341.65,3755.4,0.55,4586.25,Active
+PROD0188,Decor Product 188,Home & Kitchen,Decor,Kraftline,12750.42,8599.05,0.33,4151.37,Active
+PROD0189,Decor Product 189,Home & Kitchen,Decor,UrbanWeave,16487.8,9276.23,0.44,7211.57,Active
+PROD0190,Snacks Product 190,Grocery,Snacks,Aster,15037.62,10891.42,0.28,4146.2,Active
+PROD0191,Footwear Product 191,Fashion,Footwear,UrbanWeave,9608.7,5689.29,0.41,3919.41,Active
+PROD0192,Staples Product 192,Grocery,Staples,,2037.59,1646.95,0.19,390.64,Active
+PROD0193,Skincare Product 193,Beauty,Skincare,Aster,3553.68,2317.83,0.35,1235.85,Active
+PROD0194,Skincare Product 194,Beauty,Skincare,HomeNest,24102.91,12216.77,0.49,11886.14,Active
+PROD0195,Personal Care Product 195,Beauty,Personal Care,Aster,32079.53,25018.41,0.22,7061.12,Active
+PROD0196,Personal Care Product 196,Beauty,Personal Care,UrbanWeave,32335.92,25448.83,0.21,6887.09,Discontinued
+PROD0197,Personal Care Product 197,Beauty,Personal Care,NovaTech,41923.62,26681.52,0.36,15242.1,Active
+PROD0198,Beverages Product 198,Grocery,Beverages,NovaTech,31412.14,15634,0.50,15778.14,Active
+PROD0199,Accessories Product 199,Fashion,Accessories,UrbanWeave,22376.66,14478.01,0.35,7898.65,Active
+PROD0200,Personal Care Product 200,Beauty,Personal Care,Kraftline,17409.32,12854.48,0.26,4554.84,Active
+PROD0201,Women's Wear Product 201,Fashion,Women's Wear,,360.31,238.38,0.34,121.93,Discontinued
+PROD0202,Beverages Product 202,Grocery,Beverages,DailyHarvest,13792.08,7330.83,0.47,6461.25,Active
+PROD0203,Women's Wear Product 203,Fashion,Women's Wear,NovaTech,2242.48,1206.77,0.46,1035.71,Active
+PROD0204,Furniture Product 204,Home & Kitchen,Furniture,PureGlow,12314.75,9144.07,0.26,3170.68,Active
+PROD0205,Staples Product 205,Grocery,Staples,Aster,261.72,151.42,0.42,110.3,Active
+PROD0206,Computers Product 206,Electronics,Computers,,32548.89,19564.71,0.40,12984.18,Active
+PROD0207,Mobiles Product 207,Electronics,Mobiles,DailyHarvest,37111.97,19711.41,0.47,17400.56,Active
+PROD0208,Cookware Product 208,Home & Kitchen,Cookware,UrbanWeave,24274.55,19714.38,0.19,4560.17,Discontinued
+PROD0209,Furniture Product 209,Home & Kitchen,Furniture,DailyHarvest,36794.56,19561.33,0.47,17233.23,Active
+PROD0210,Household Product 210,Grocery,Household,Kraftline,7171.89,3842.25,0.46,3329.64,Active
+PROD0211,Accessories Product 211,Fashion,Accessories,HomeNest,4396.45,2273.67,0.48,2122.78,Active
+PROD0212,Accessories Product 212,Fashion,Accessories,DailyHarvest,42462.25,21942.39,0.48,20519.86,Active
+PROD0213,Furniture Product 213,Home & Kitchen,Furniture,PureGlow,39859.22,29993.05,0.25,9866.17,Active
+PROD0214,Men's Wear Product 214,Fashion,Men's Wear,Kraftline,19301.92,11935.51,0.38,7366.41,Active
+PROD0215,Snacks Product 215,Grocery,Snacks,UrbanWeave,32758.78,24534.93,0.25,8223.85,Discontinued
+PROD0216,Skincare Product 216,Beauty,Skincare,NovaTech,5128.7,2333.63,0.54,2795.07,Active
+PROD0217,Men's Wear Product 217,Fashion,Men's Wear,NovaTech,12190.28,9719.08,0.20,2471.2,Active
+PROD0218,Computers Product 218,Electronics,Computers,HomeNest,38401.72,18488.01,0.52,19913.71,Discontinued
+PROD0219,Household Product 219,Grocery,Household,Vivid,36732.64,20707.38,0.44,16025.26,Active
+PROD0220,Men's Wear Product 220,Electronics ,Men's Wear,UrbanWeave,24549.53,13476.68,0.45,11072.85,Active
+PROD0221,Mobiles Product 221,Electronics,Mobiles,Kraftline,24599.51,12003.32,0.51,12596.19,Active
+PROD0222,Audio Product 222,Electronics,Audio,HomeNest,1274.26,774.8,0.39,499.46,Active
+PROD0223,Furniture Product 223,Home & Kitchen,Furniture,UrbanWeave,41491.67,29178.37,0.30,12313.3,Discontinued
+PROD0224,Men's Wear Product 224,Fashion,Men's Wear,DailyHarvest,10257.83,8246.19,0.20,2011.64,Active
+PROD0225,Computers Product 225,Electronics,Computers,UrbanWeave,5501.24,4354.94,0.21,1146.3,Active
+PROD0226,Snacks Product 226,Grocery,Snacks,HomeNest,8176.61,5284.36,0.35,2892.25,Discontinued
+PROD0227,Footwear Product 227,Fashion,Footwear,UrbanWeave,28188.8,15678.39,0.44,12510.41,Active
+PROD0228,Personal Care Product 228,Beauty,Personal Care,UrbanWeave,16735.61,9174.43,0.45,7561.18,Active
+PROD0229,Women's Wear Product 229,Fashion,Women's Wear,Vivid,14546.79,8648.38,0.41,5898.41,Active
+PROD0230,Accessories Product 230,Electronics,Accessories,UrbanWeave,43189.38,23885.29,0.45,19304.09,Active
+PROD0231,Women's Wear Product 231,Fashion,Women's Wear,Vivid,34585.35,20075.59,0.42,14509.76,Discontinued
+PROD0232,Personal Care Product 232,Beauty,Personal Care,Aster,43783.6,29450.82,0.33,14332.78,Active
+PROD0233,Accessories Product 233,Fashion,Accessories,Vivid,18955.37,12016.34,0.37,6939.03,Active
+PROD0234,Skincare Product 234,Beauty,Skincare,PureGlow,26226.77,15895.55,0.39,10331.22,Active
+PROD0235,Footwear Product 235,Fashion,Footwear,NovaTech,327.4,267.73,0.18,59.67,Active
+PROD0236,Household Product 236,Grocery,Household,,43101.14,34081.56,0.21,9019.58,Active
+PROD0237,Furniture Product 237,Electronics ,Furniture,Kraftline,13401.73,6745.52,0.50,6656.21,Active
+PROD0238,Women's Wear Product 238,Fashion,Women's Wear,HomeNest,2701.84,1353.59,0.50,1348.25,Discontinued
+PROD0239,Accessories Product 239,Electronics,Accessories,UrbanWeave,16850.83,11955.98,0.29,4894.85,Discontinued
+PROD0240,Snacks Product 240,Grocery,Snacks,UrbanWeave,1551.35,907.76,0.41,643.59,Active
+PROD0241,Mobiles Product 241,Electronics,Mobiles,HomeNest,25698.97,19301.81,0.25,6397.16,Active
+PROD0242,Personal Care Product 242,Beauty,Personal Care,,6476.18,4178.15,0.35,2298.03,Discontinued
+PROD0243,Personal Care Product 243,Beauty,Personal Care,NovaTech,15312.03,11317.38,0.26,3994.65,Active
+PROD0244,Audio Product 244,Electronics,Audio,HomeNest,2887.1,1985.48,0.31,901.62,Active
+PROD0245,Accessories Product 245,Electronics,Accessories,Vivid,37503.9,26311.4,0.30,11192.5,Active
+PROD0246,Beverages Product 246,Grocery,Beverages,HomeNest,31978.72,19403.34,0.39,12575.38,Active
+PROD0247,Accessories Product 247,Electronics,Accessories,PureGlow,44011.08,21842.67,0.50,22168.41,Discontinued
+PROD0248,Staples Product 248,Grocery,Staples,UrbanWeave,10006.23,5182.89,0.48,4823.34,Discontinued
+PROD0249,Haircare Product 249,Beauty,Haircare,Kraftline,29440.61,17661.04,0.40,11779.57,Active
+PROD0250,Computers Product 250,Electronics,Computers,UrbanWeave,29169.44,15227.92,0.48,13941.52,Active
